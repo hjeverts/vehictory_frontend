@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 22 # gelijk houden met de Dockerfile
+          node-version: 26 # gelijk houden met de Dockerfile
           cache: npm
       - run: npm ci
       - run: npm test -- --watch=false
